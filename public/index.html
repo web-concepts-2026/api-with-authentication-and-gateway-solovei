@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">TechShop</a>
+      <nav class="nav">
+        <a href="#products_page" class="active">Products</a>
+        <a href="#categories_page">Categories</a>
+        <a href="#brands_page">Brands</a>
+        <a href="#about_page">About</a>
+      </nav>
+      <div id="user-controls" hidden>
+        <span id="user-display" class="user-name"></span>
+        <button type="button" class="btn btn-sm" id="logout-btn">Logout</button>
+      </div>
+      <button type="button" id="cart-btn">
+        <span class="badge" id="cart-count">Cart 0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="login-card" id="login-section">
+      <h2>Sign in</h2>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="login-input">Login</label>
+          <input type="text" id="login-input" name="login" required placeholder="Enter your username or login">
+        </div>
+        <div class="form-group">
+          <label for="password-input">Password</label>
+          <input type="password" id="password-input" name="password" required placeholder="Enter your password">
+        </div>
+        <p id="login-error" class="status error"></p>
+        <button type="submit" class="btn btn-primary">Log in</button>
+      </form>
+    </section>
+
+    <div id="shop-section" hidden>
+      <p id="status" class="status"></p>
+      <section id="products" class="products">
+        
+      </section>
+
+      <nav class="pagination" id="pagination">
+        <button type="button" class="btn" id="btn_prev" disabled>← Prev</button>
+        <span id="page-info">Page 1 of 7</span>
+        <button type="button" class="btn" id="btn_next" >Next →</button>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 TechShop · KSE Web Concepts · DOM practice</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
